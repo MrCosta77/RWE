@@ -1,5 +1,9 @@
 # 🧬 CDISC-Inspired Clinical Data Pipeline (Raw to SDTM/ADaM)
 
+[![Quality gates](https://github.com/MrCosta77/Clinical-data-to-CDISC/actions/workflows/quality.yml/badge.svg)](https://github.com/MrCosta77/Clinical-data-to-CDISC/actions/workflows/quality.yml)
+[![SAS and Python](https://img.shields.io/badge/SAS%20%2B%20Python-clinical%20programming-1F6FEB)](https://github.com/MrCosta77/Clinical-data-to-CDISC)
+[![License: Apache 2.0](https://img.shields.io/badge/License-Apache%202.0-D22128.svg)](LICENSE)
+
 An educational end-to-end clinical data pipeline demonstrating the transformation of raw, unstructured Electronic Data Capture (EDC) exports into **CDISC SDTM (Study Data Tabulation Model)** and **ADaM (Analysis Data Model)** datasets. 
 
 This project is designed to showcase clinical data engineering, defensive SAS programming, and statistical analysis dataset derivation, culminating in a structural Define-XML v2.0 metadata prototype.
